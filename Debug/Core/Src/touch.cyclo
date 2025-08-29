@@ -1,0 +1,10 @@
+../Core/Src/touch.c:44:6:tp_init	1
+../Core/Src/touch.c:55:6:tp_draw_touch_point	1
+../Core/Src/touch.c:72:6:tp_draw_big_point	1
+../Core/Src/touch.c:92:6:tp_show_info	1
+../Core/Src/touch.c:157:9:tp_scan	8
+../Core/Src/touch.c:200:6:tp_adjust	1
+../Core/Src/touch.c:378:6:tp_dialog	1
+../Core/Src/touch.c:383:6:tp_draw_board	6
+../Core/Src/touch.c:400:9:tp_handle_buttons	22
+../Core/Src/touch.c:449:13:tp_get_xy	1
